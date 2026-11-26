@@ -189,22 +189,8 @@ footer .small { font-size:.85rem; margin-top:.5rem; color:#666; }
           <figcaption>NetherOS masaüstü görünümü</figcaption>
         </figure>
       </div>
-
-      <!-- VİDEO 1: Depodaki kendi video dosyan (HTML5 video) -->
       <div class="video-block">
-        
-        
-        
       </div>
-
-      <!-- VİDEO 2 (İSTEĞE BAĞLI): YouTube. Kullanmak için yorum işaretlerini kaldır, VIDEO_ID'yi değiştir.
-      <div class="video-block">
-        <h3>YouTube Videosu</h3>
-        <div class="video-wrap">
-          <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-        </div>
-      </div>
-      -->
     </section>
 
     <section class="highlight">
@@ -225,7 +211,7 @@ footer .small { font-size:.85rem; margin-top:.5rem; color:#666; }
     <h1>MC MOD</h1>
     <div class="red-line center"></div>
     <p class="page-subtitle">
-      Bu modlar MCreator ile yapılmıştır. Kod yazmadan mod yapmak için:
+      Bu modlar MCreator ile yapılmıştır. Sizde böyle modları kaliteli bir şekilde yapabilirsiniz:
       <a href="https://mcreator.net/" target="_blank" rel="noopener" style="color:var(--accent)">mcreator.net</a>
     </p>
     <div class="product-grid">
@@ -252,19 +238,6 @@ footer .small { font-size:.85rem; margin-top:.5rem; color:#666; }
         <p class="hint" style="margin-top:.5rem"><strong>NOT:</strong> sadece şaka amaçlıdır, ciddiye almayın</p>
       </article>
     </div>
-
-    <!-- Mod tanıtım videosu (istersen yorumu kaldır) -->
-    <!--
-    <div class="video-block">
-      <h3>Mod Tanıtımı</h3>
-      <div class="video-wrap">
-        <video controls preload="metadata" playsinline>
-          <source src="mod-tanitim.mp4" type="video/mp4">
-        </video>
-      </div>
-    </div>
-    -->
-
     <section class="highlight">
       <a class="btn" onclick="go('home')">Ana sayfaya git</a>
     </section>
@@ -312,7 +285,6 @@ footer .small { font-size:.85rem; margin-top:.5rem; color:#666; }
 
 <script>
 function go(id) {
-  // başka sayfaya geçerken açık videoları durdur
   document.querySelectorAll('video').forEach(v => v.pause());
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('nav a').forEach(a => a.classList.remove('active'));
