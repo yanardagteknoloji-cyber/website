@@ -448,7 +448,7 @@
       "現在、パソコンとスマートフォン向けにアプリやウェブサイト、そしておそらくパソコン用OSなどを開発しています。すべてみなさんのために作っています。製品をお使いいただきありがとうございます。まったく新しい製品もお届けしますのでご期待ください!",
       "현재 컴퓨터와 휴대폰용 제품을 만들고 있습니다. 앱, 웹사이트, 그리고 어쩌면 컴퓨터용 OS까지? 모두 여러분을 위해 만듭니다. 우리 제품을 사용해 주신다면 팀을 대표해 감사드립니다. 걱정 마세요, 완전히 새로운 제품으로 돌아오겠습니다!"
     ],
-    "Android 5'e kadar destekliyor! Hemen indir": [
+    "Android 5 ve üstü destekliyor! Hemen indir": [
       "Supports Android 5 and above! Download now",
       "Unterstützt Android 5 und höher! Jetzt herunterladen",
       "Compatible avec Android 5 et versions ultérieures ! Téléchargez-la maintenant",
