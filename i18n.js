@@ -338,16 +338,6 @@
       "これらの MOD は MCreator で作られました。あなたも高品質な MOD を作れます:",
       "이 모드들은 MCreator로 만들었습니다. 여러분도 이렇게 훌륭한 모드를 만들 수 있습니다:"
     ],
-    "Adala istediğinizi yapın :)": [
-      "Do whatever you want to Adal :)",
-      "Macht mit Adal, was ihr wollt :)",
-      "Faites ce que vous voulez avec Adal :)",
-      "Haz lo que quieras con Adal :)",
-      "Делайте с Адалом что хотите :)",
-      "想对 Adal 做什么都可以 :)",
-      "Adal には好きなことをしてください :)",
-      "Adal에게 원하는 대로 해 보세요 :)"
-    ],
     "NOT:": [
       "NOTE:",
       "HINWEIS:",
@@ -458,26 +448,6 @@
       "現在、パソコンとスマートフォン向けにアプリやウェブサイト、そしておそらくパソコン用OSなどを開発しています。すべてみなさんのために作っています。製品をお使いいただきありがとうございます。まったく新しい製品もお届けしますのでご期待ください!",
       "현재 컴퓨터와 휴대폰용 제품을 만들고 있습니다. 앱, 웹사이트, 그리고 어쩌면 컴퓨터용 OS까지? 모두 여러분을 위해 만듭니다. 우리 제품을 사용해 주신다면 팀을 대표해 감사드립니다. 걱정 마세요, 완전히 새로운 제품으로 돌아오겠습니다!"
     ],
-    "\"oku beni\" dosyasına bakınız": [
-      "see the \"read me\" file",
-      "siehe die Datei \"Read me\"",
-      "voir le fichier \"Read me\"",
-      "consulta el archivo \"Read me\"",
-      "смотрите файл \"Read me\"",
-      "请查看 \"Read me\" 文件",
-      "\"Read me\" ファイルをご覧ください",
-      "\"Read me\" 파일을 참고하세요"
-    ],
-    "orada bütün bilgiler mevcuttur": [
-      "all the information is there",
-      "Dort stehen alle Informationen",
-      "toutes les informations s'y trouvent",
-      "allí encontrarás toda la información",
-      "там есть вся информация",
-      "所有信息都在里面",
-      "すべての情報がそこにあります",
-      "모든 정보가 그 안에 있습니다"
-    ],
     "Android 5'e kadar destekliyor! Hemen indir": [
       "Supports Android 5 and above! Download now",
       "Unterstützt Android 5 und höher! Jetzt herunterladen",
@@ -508,15 +478,45 @@
       "yapılış.png をご覧ください。ハウス MOD の作り方の手順を説明した画像です。",
       "yapılış.png를 참고하세요. 집 모드의 제작 단계를 설명하는 이미지입니다."
     ],
-    "modun bir yapılışı yok çünkü zaten yaratıcı modda çalışıyor.": [
-      "there is no build guide for this mod, because it already works in creative mode.",
-      "Für diesen Mod gibt es keine Bauanleitung, da er ohnehin im Kreativmodus funktioniert.",
-      "il n'y a pas de guide de création pour ce mod, car il fonctionne déjà en mode créatif.",
-      "este mod no tiene guía de creación porque ya funciona en modo creativo.",
-      "у этого мода нет руководства по созданию, потому что он и так работает в творческом режиме.",
-      "这个模组没有制作教程,因为它本来就在创造模式下运行。",
-      "このMODには作り方の説明はありません。もともとクリエイティブモードで動作するためです。",
-      "이 모드는 이미 크리에이티브 모드에서 작동하므로 제작 방법 안내가 없습니다."
+    "\"oku beni\" dosyasına bakınız orada bütün bilgiler mevcuttur": [
+      "see the \"read me\" file, it has all the information",
+      "siehe die Datei \"Read me\", dort stehen alle Informationen",
+      "voir le fichier \"Read me\", toutes les informations s'y trouvent",
+      "consulta el archivo \"Read me\", allí encontrarás toda la información",
+      "смотрите файл \"Read me\", там есть вся информация",
+      "请查看 \"Read me\" 文件,所有信息都在里面",
+      "\"Read me\" ファイルをご覧ください。すべての情報がそこにあります",
+      "\"Read me\" 파일을 참고하세요. 모든 정보가 그 안에 있습니다"
+    ],
+    "NetherOS nedir?": [
+      "What is NetherOS?",
+      "Was ist NetherOS?",
+      "Qu'est-ce que NetherOS ?",
+      "¿Qué es NetherOS?",
+      "Что такое NetherOS?",
+      "什么是 NetherOS?",
+      "NetherOS とは?",
+      "NetherOS란?"
+    ],
+    "Linux dünyasında bir söz vardır , eski bir bilgisayarın varsa linux kur . Bu doğrudur eski bilgisayarlarda linux çok iyi çalışır ama neden linux kapalı kaynak işletim sistemlerini geçemesin? Bunlardan bir tanesi inanılmaz çöküşteydi hava durumu uygulaması için fazla RAM tüketimi can sıkar. Fakat bune en kötü zamanında geçebilen bir distro oldu fakat kapalı kaynak işletim sistemi sahipleri yeni güncellemeyle RAM tüketimini baya azaltı. NetherOS az kaynak tüketmeye değil en iyi performansı vermek için yani neden en yeni sisteminde açık kaynaklı işletim olsa ve bilgisayarın sonuna kadar zorlasa? Yakında...": [
+      "There is a saying in the Linux world: if you have an old computer, install Linux. It's true, Linux runs very well on old computers, but why shouldn't Linux be able to beat closed-source operating systems? One of those systems was in an incredible slump, and its heavy RAM usage for a simple weather app was annoying. A distro managed to overtake it at its worst moment, but the owners of closed-source operating systems have since cut RAM usage a lot with a new update. NetherOS is not about using few resources, but about delivering the best performance: so why shouldn't the newest system be an open-source OS that pushes the computer to its limits? Coming soon...",
+      "In der Linux-Welt gibt es einen Spruch: Wenn du einen alten Computer hast, installiere Linux. Das stimmt, auf alten Computern läuft Linux sehr gut – aber warum sollte Linux nicht auch Betriebssysteme mit geschlossenem Quellcode überholen können? Eines davon steckte in einer unglaublichen Krise, und sein hoher RAM-Verbrauch schon für eine einfache Wetter-App war lästig. Eine Distribution konnte es in seiner schlechtesten Phase überholen, doch die Hersteller geschlossener Systeme haben den RAM-Verbrauch mit einem neuen Update deutlich gesenkt. NetherOS will nicht wenig Ressourcen verbrauchen, sondern die beste Leistung liefern: Warum sollte das neueste System nicht ein Open-Source-Betriebssystem sein, das den Computer bis zum Äußersten ausreizt? Bald mehr...",
+      "Dans le monde de Linux, on dit : si vous avez un vieil ordinateur, installez Linux. C'est vrai, Linux fonctionne très bien sur les vieux ordinateurs, mais pourquoi Linux ne pourrait-il pas dépasser les systèmes d'exploitation propriétaires ? L'un d'eux traversait une chute incroyable, et sa forte consommation de RAM pour une simple application météo était agaçante. Une distribution a réussi à le dépasser à son pire moment, mais les éditeurs de systèmes propriétaires ont nettement réduit la consommation de RAM avec une nouvelle mise à jour. NetherOS ne cherche pas à consommer peu de ressources, mais à offrir les meilleures performances : pourquoi le système le plus récent ne serait-il pas un système libre qui pousse l'ordinateur à fond ? Bientôt...",
+      "En el mundo de Linux hay un dicho: si tienes un ordenador viejo, instala Linux. Es cierto, Linux funciona muy bien en ordenadores antiguos, pero ¿por qué Linux no podría superar a los sistemas operativos de código cerrado? Uno de ellos atravesaba una caída increíble, y su alto consumo de RAM para una simple aplicación del tiempo resultaba molesto. Una distribución logró superarlo en su peor momento, pero los dueños de los sistemas cerrados han reducido bastante el consumo de RAM con una nueva actualización. NetherOS no busca consumir pocos recursos, sino ofrecer el mejor rendimiento: ¿por qué el sistema más reciente no podría ser un sistema operativo de código abierto que exprima el ordenador al máximo? Próximamente...",
+      "В мире Linux есть поговорка: если у вас старый компьютер, установите Linux. Это правда, на старых компьютерах Linux работает очень хорошо, но почему бы Linux не обойти операционные системы с закрытым кодом? Одна из них переживала невероятный упадок, а её высокое потребление ОЗУ даже для простого приложения погоды раздражало. Один из дистрибутивов смог обогнать её в худший для неё момент, но владельцы закрытых систем с новым обновлением заметно снизили потребление ОЗУ. NetherOS стремится не к малому потреблению ресурсов, а к наилучшей производительности: почему бы самой новой системе не быть операционной системой с открытым кодом, которая выжимает из компьютера всё? Скоро...",
+      "Linux 圈里有句话:如果你有一台旧电脑,就装 Linux。这没错,Linux 在旧电脑上运行得非常好,但为什么 Linux 不能超越闭源操作系统呢?其中一个系统曾经陷入严重的低谷,仅为一个天气应用就占用大量内存,令人烦恼。曾有一个发行版在它最糟糕的时候超越了它,但闭源系统的厂商通过新的更新大幅降低了内存占用。NetherOS 的目标不是少占用资源,而是提供最佳性能:为什么最新的系统不能是一个把电脑性能发挥到极致的开源操作系统呢?敬请期待……",
+      "Linux の世界には「古いパソコンがあるなら Linux を入れろ」という言葉があります。確かに、古いパソコンでは Linux はとてもよく動きます。でも、なぜ Linux がクローズドソースの OS を超えられないのでしょうか? そのうちの一つは大きな不調に陥り、天気アプリだけでメモリを大量に消費するのは煩わしいものでした。最悪の時期に追い抜いたディストリビューションもありましたが、クローズドソース OS の提供元は新しいアップデートでメモリ使用量を大幅に減らしました。NetherOS が目指すのは少ないリソースで動くことではなく、最高のパフォーマンスを出すことです。最新のシステムが、パソコンの性能を限界まで引き出すオープンソース OS であってもいいのではないでしょうか? 近日公開……",
+      "리눅스 세계에는 오래된 컴퓨터가 있으면 리눅스를 설치하라는 말이 있습니다. 맞는 말이고, 오래된 컴퓨터에서 리눅스는 아주 잘 돌아갑니다. 하지만 왜 리눅스가 폐쇄형 운영체제를 앞지르지 못해야 할까요? 그중 하나는 엄청난 부진에 빠져 있었고, 날씨 앱 하나에도 RAM을 많이 쓰는 점이 불편했습니다. 최악의 시기에 이를 앞지른 배포판도 있었지만, 폐쇄형 운영체제 쪽도 새 업데이트로 RAM 사용량을 크게 줄였습니다. NetherOS는 적은 자원을 쓰는 것이 아니라 최고의 성능을 내는 것을 목표로 합니다. 최신 시스템이 컴퓨터를 한계까지 끌어올리는 오픈소스 운영체제라면 안 될 이유가 있을까요? 곧 공개됩니다..."
+    ],
+    "Adala istediğinizi yapın :) modun bir yapılışı yok çünkü zaten yaratıcı modda çalışıyor": [
+      "Do whatever you want to Adal :) there is no build guide for this mod, because it already works in creative mode",
+      "Macht mit Adal, was ihr wollt :) Für diesen Mod gibt es keine Bauanleitung, da er ohnehin im Kreativmodus funktioniert",
+      "Faites ce que vous voulez avec Adal :) il n'y a pas de guide de création pour ce mod, car il fonctionne déjà en mode créatif",
+      "Haz lo que quieras con Adal :) este mod no tiene guía de creación porque ya funciona en modo creativo",
+      "Делайте с Адалом что хотите :) у этого мода нет руководства по созданию, потому что он и так работает в творческом режиме",
+      "想对 Adal 做什么都可以 :) 这个模组没有制作教程,因为它本来就在创造模式下运行",
+      "Adal には好きなことをしてください :) このMODには作り方の説明はありません。もともとクリエイティブモードで動作するためです",
+      "Adal에게 원하는 대로 해 보세요 :) 이 모드는 이미 크리에이티브 모드에서 작동하므로 제작 방법 안내가 없습니다"
     ]
   };
 
