@@ -1,11 +1,3 @@
-/*
- * Yanardağ - çoklu dil desteği (otomatik)
- * Kullanım: </body> etiketinden hemen önce şunu ekleyin:
- *   <script src="i18n.js"></script>
- * Dil, ziyaretçinin tarayıcı diline göre OTOMATİK seçilir. Desteklenmeyen
- * dillerde İngilizce gösterilir. Çevirisi olmayan metinler Türkçe kalır.
- * Test için adrese ?lang=ko gibi bir ek yapılabilir.
- */
 (function () {
   'use strict';
 
@@ -13,10 +5,39 @@
     tr: 'Türkçe', en: 'English', de: 'Deutsch', fr: 'Français', es: 'Español',
     ru: 'Русский', zh: '中文', ja: '日本語', ko: '한국어'
   };
-  // Her satırdaki çeviri sırası: en, de, fr, es, ru, zh, ja, ko
   var CODES = ['en', 'de', 'fr', 'es', 'ru', 'zh', 'ja', 'ko'];
 
   var T = {
+    "404 - Yanlış yerdesin...": [
+      "404 - You're in the wrong place...",
+      "404 - Du bist hier falsch...",
+      "404 - Tu es au mauvais endroit...",
+      "404 - Estás en el lugar equivocado...",
+      "404 - Ты не там, где нужно...",
+      "404 - 你走错地方了...",
+      "404 - 場所を間違えています...",
+      "404 - 잘못 찾아오셨어요..."
+    ],
+    "Yanlış yerdesin...": [
+      "You're in the wrong place...",
+      "Du bist hier falsch...",
+      "Tu es au mauvais endroit...",
+      "Estás en el lugar equivocado...",
+      "Ты не там, где нужно...",
+      "你走错地方了...",
+      "場所を間違えています...",
+      "잘못 찾아오셨어요..."
+    ],
+    "Geri Dön": [
+      "Go Back",
+      "Zurück",
+      "Retour",
+      "Volver",
+      "Назад",
+      "返回",
+      "戻る",
+      "돌아가기"
+    ],
     "Ana Sayfa": [
       "Home",
       "Startseite",
@@ -469,7 +490,6 @@
     ]
   };
 
-  // Tek düğümde birleşik görünen ifadeler
   [['Geri dönüşleriniz için', 'Gmail ile konuşabilirsiniz', ': '], ['Konumu:', 'Lider', ' ']].forEach(function (c) {
     T[c[0] + ' ' + c[1]] = T[c[0]].map(function (a, i) {
       return a + (CODES[i] === 'ko' ? ' ' : c[2]) + T[c[1]][i];
@@ -517,8 +537,6 @@
     document.documentElement.lang = lang;
   }
 
-  // Dil otomatik seçilir: tarayıcının dil tercihleri sırayla kontrol edilir.
-  // Desteklenen dil yoksa İngilizce gösterilir. Test için: sayfa-adresi?lang=ko
   function pickInitial() {
     var q = new URLSearchParams(location.search).get('lang');
     if (q && LANGS[q]) return q;
