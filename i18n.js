@@ -188,16 +188,6 @@
       "PC 用の動画・音声ダウンロードツール",
       "PC용 동영상 및 오디오 다운로드 도구"
     ],
-    "lütfen oku beni dosyasına bakınız": [
-      "please see the README file",
-      "bitte beachte die README-Datei",
-      "veuillez consulter le fichier README",
-      "consulta el archivo README",
-      "пожалуйста, смотрите файл README",
-      "请查看 README 文件",
-      "README ファイルをご覧ください",
-      "README 파일을 참고하세요"
-    ],
     "Açık Kaynak": [
       "Open Source",
       "Open Source",
@@ -348,26 +338,6 @@
       "これらの MOD は MCreator で作られました。あなたも高品質な MOD を作れます:",
       "이 모드들은 MCreator로 만들었습니다. 여러분도 이렇게 훌륭한 모드를 만들 수 있습니다:"
     ],
-    "lütfen yapılış.png'ye bakın": [
-      "please check yapılış.png to see how it was made",
-      "siehe yapılış.png, um zu sehen, wie es gemacht wurde",
-      "voir yapılış.png pour savoir comment il a été fait",
-      "consulta yapılış.png para ver cómo se hizo",
-      "как это сделано, смотрите в yapılış.png",
-      "制作方法请查看 yapılış.png",
-      "作り方は yapılış.png をご覧ください",
-      "만드는 방법은 yapılış.png를 참고하세요"
-    ],
-    "lütfen yapılış.png dosyalarına bakınız": [
-      "please check yapılış.png to see how it was made",
-      "siehe yapılış.png, um zu sehen, wie es gemacht wurde",
-      "voir yapılış.png pour savoir comment il a été fait",
-      "consulta yapılış.png para ver cómo se hizo",
-      "как это сделано, смотрите в yapılış.png",
-      "制作方法请查看 yapılış.png",
-      "作り方は yapılış.png をご覧ください",
-      "만드는 방법은 yapılış.png를 참고하세요"
-    ],
     "Adala istediğinizi yapın :)": [
       "Do whatever you want to Adal :)",
       "Macht mit Adal, was ihr wollt :)",
@@ -487,6 +457,66 @@
       "我们目前正在为电脑和手机开发产品:应用、网站,也许还有一个电脑操作系统。这一切都是为你们而做。如果你正在使用我们的产品,团队向你表示感谢。别担心,全新的产品即将到来!",
       "現在、パソコンとスマートフォン向けにアプリやウェブサイト、そしておそらくパソコン用OSなどを開発しています。すべてみなさんのために作っています。製品をお使いいただきありがとうございます。まったく新しい製品もお届けしますのでご期待ください!",
       "현재 컴퓨터와 휴대폰용 제품을 만들고 있습니다. 앱, 웹사이트, 그리고 어쩌면 컴퓨터용 OS까지? 모두 여러분을 위해 만듭니다. 우리 제품을 사용해 주신다면 팀을 대표해 감사드립니다. 걱정 마세요, 완전히 새로운 제품으로 돌아오겠습니다!"
+    ],
+    "\"oku beni\" dosyasına bakınız": [
+      "see the \"read me\" file",
+      "siehe die Datei \"Read me\"",
+      "voir le fichier \"Read me\"",
+      "consulta el archivo \"Read me\"",
+      "смотрите файл \"Read me\"",
+      "请查看 \"Read me\" 文件",
+      "\"Read me\" ファイルをご覧ください",
+      "\"Read me\" 파일을 참고하세요"
+    ],
+    "orada bütün bilgiler mevcuttur": [
+      "all the information is there",
+      "Dort stehen alle Informationen",
+      "toutes les informations s'y trouvent",
+      "allí encontrarás toda la información",
+      "там есть вся информация",
+      "所有信息都在里面",
+      "すべての情報がそこにあります",
+      "모든 정보가 그 안에 있습니다"
+    ],
+    "Android 5'e kadar destekliyor! Hemen indir": [
+      "Supports Android 5 and above! Download now",
+      "Unterstützt Android 5 und höher! Jetzt herunterladen",
+      "Compatible avec Android 5 et versions ultérieures ! Téléchargez-la maintenant",
+      "¡Compatible con Android 5 y versiones posteriores! Descárgala ya",
+      "Поддерживает Android 5 и выше! Скачайте сейчас",
+      "支持 Android 5 及以上版本!立即下载",
+      "Android 5 以降に対応!今すぐダウンロード",
+      "Android 5 이상을 지원합니다! 지금 다운로드하세요"
+    ],
+    "yapılış.png'ye bakın totemin yapılışıyla ilgili png var.": [
+      "see yapılış.png, an image about how the totem is made.",
+      "siehe yapılış.png, ein Bild dazu, wie der Totem gemacht wird.",
+      "voir yapılış.png, une image sur la fabrication du totem.",
+      "consulta yapılış.png, una imagen sobre cómo se hace el tótem.",
+      "смотрите yapılış.png — изображение о том, как сделан тотем.",
+      "请查看 yapılış.png,这是一张关于图腾制作方法的图片。",
+      "yapılış.png をご覧ください。トーテムの作り方を説明した画像です。",
+      "yapılış.png를 참고하세요. 토템 제작 방법에 대한 이미지입니다."
+    ],
+    "yapılış.png dosyalarına bakınız ev modu hakkında yapım aşamalarını anlatan bir png.": [
+      "see yapılış.png, an image explaining the build steps of the house mod.",
+      "siehe yapılış.png, ein Bild mit den Bauschritten des Haus-Mods.",
+      "voir yapılış.png, une image expliquant les étapes de création du mod de maison.",
+      "consulta yapılış.png, una imagen que explica los pasos para crear el mod de la casa.",
+      "смотрите yapılış.png — изображение с этапами создания мода с домом.",
+      "请查看 yapılış.png,这是一张讲解房屋模组制作步骤的图片。",
+      "yapılış.png をご覧ください。ハウス MOD の作り方の手順を説明した画像です。",
+      "yapılış.png를 참고하세요. 집 모드의 제작 단계를 설명하는 이미지입니다."
+    ],
+    "modun bir yapılışı yok çünkü zaten yaratıcı modda çalışıyor.": [
+      "there is no build guide for this mod, because it already works in creative mode.",
+      "Für diesen Mod gibt es keine Bauanleitung, da er ohnehin im Kreativmodus funktioniert.",
+      "il n'y a pas de guide de création pour ce mod, car il fonctionne déjà en mode créatif.",
+      "este mod no tiene guía de creación porque ya funciona en modo creativo.",
+      "у этого мода нет руководства по созданию, потому что он и так работает в творческом режиме.",
+      "这个模组没有制作教程,因为它本来就在创造模式下运行。",
+      "このMODには作り方の説明はありません。もともとクリエイティブモードで動作するためです。",
+      "이 모드는 이미 크리에이티브 모드에서 작동하므로 제작 방법 안내가 없습니다."
     ]
   };
 
