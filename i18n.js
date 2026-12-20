@@ -8,6 +8,26 @@
   var CODES = ['en', 'de', 'fr', 'es', 'ru', 'zh', 'ja', 'ko'];
 
   var T = {
+    "Geliştirme aşamasındaki işletim sistemimiz": [
+      "Our operating system, currently in development",
+      "Unser Betriebssystem in Entwicklung",
+      "Notre système d'exploitation en développement",
+      "Nuestro sistema operativo en desarrollo",
+      "Наша операционная система в разработке",
+      "我们正在开发的操作系统",
+      "開発中の私たちのオペレーティングシステム",
+      "개발 중인 우리의 운영 체제"
+    ],
+    "Sayfaya git": [
+      "Go to page",
+      "Zur Seite",
+      "Voir la page",
+      "Ir a la página",
+      "Перейти на страницу",
+      "前往页面",
+      "ページへ",
+      "페이지로 이동"
+    ],
     "404 - Yanlış yerdesin...": [
       "404 - You're in the wrong place...",
       "404 - Du bist hier falsch...",
@@ -328,7 +348,7 @@
       "ホームへ",
       "홈으로 가기"
     ],
-    "Bu modlar MCreator ile yapılmıştır. Sizde böyle modları kaliteli bir şekilde yapabilirsiniz:": [
+    "Bu modlar MCreator ile yapılmıştır. Siz de böyle modları kaliteli bir şekilde yapabilirsiniz:": [
       "These mods were made with MCreator. You can make quality mods like these too:",
       "Diese Mods wurden mit MCreator erstellt. Auch du kannst solche Mods in guter Qualität machen:",
       "Ces mods ont été créés avec MCreator. Vous aussi, vous pouvez créer des mods de qualité comme ceux-ci :",
