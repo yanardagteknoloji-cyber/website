@@ -98,6 +98,48 @@ footer .small { font-size:.85rem; margin-top:.5rem; color:#666; }
 @keyframes lineGrow { from{width:0;opacity:0} to{opacity:1} }
 @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; } }
+
+:root { --noel-red:#e8222e; --noel-green:#2fa862; --noel-gold:#ffd24a; }
+body { background:linear-gradient(180deg,#0b1d14 0,#000 520px) no-repeat; background-color:#000; }
+.navbar { background:rgba(0,0,0,.94); }
+.navbar::after { content:''; position:absolute; left:0; right:0; bottom:-7px; height:7px; pointer-events:none;
+  background:
+    radial-gradient(circle at 10px 3.5px,#ff3b3b 0 3px,transparent 3.6px),
+    radial-gradient(circle at 30px 3.5px,#ffd24a 0 3px,transparent 3.6px),
+    radial-gradient(circle at 50px 3.5px,#3ddc84 0 3px,transparent 3.6px),
+    radial-gradient(circle at 70px 3.5px,#4aa8ff 0 3px,transparent 3.6px);
+  background-size:80px 7px; background-repeat:repeat-x; animation:noelTwinkle 2.4s ease-in-out infinite; }
+nav a.active::after { background:var(--noel-green); }
+.red-line { background:repeating-linear-gradient(135deg,var(--noel-red) 0 10px,#fff 10px 20px); }
+.btn:hover { box-shadow:0 6px 20px rgba(47,168,98,.45); }
+.btn-outline:hover { border-color:var(--noel-green) !important; color:var(--noel-green) !important; }
+.hero-image img, .founder-img { filter:drop-shadow(0 0 30px rgba(255,210,74,.22)); }
+.product-card { border-top-width:3px; }
+.product-card:nth-child(odd) { border-top-color:#e8222e99; }
+.product-card:nth-child(even) { border-top-color:#2fa86299; }
+.product-card:hover { border-color:#2fa86288; box-shadow:0 12px 28px rgba(0,0,0,.4),0 0 22px rgba(47,168,98,.15); }
+.netheros-shot:hover { box-shadow:0 8px 30px rgba(47,168,98,.28); }
+body::before, body::after { content:''; position:fixed; pointer-events:none; z-index:90; }
+body::before { top:-300px; left:-300px; width:calc(100% + 300px); height:calc(100% + 300px); background-size:300px 300px; opacity:.85;
+  background-image:
+    radial-gradient(circle at 20px 30px,#fff 0 1.6px,transparent 2.4px),
+    radial-gradient(circle at 90px 150px,#fff 0 2.4px,transparent 3.2px),
+    radial-gradient(circle at 160px 60px,#fff 0 1.4px,transparent 2.2px),
+    radial-gradient(circle at 230px 210px,#fff 0 2px,transparent 2.8px),
+    radial-gradient(circle at 270px 100px,#fff 0 1.6px,transparent 2.4px),
+    radial-gradient(circle at 130px 260px,#fff 0 1.8px,transparent 2.6px);
+  animation:noelSnowA 16s linear infinite; }
+body::after { top:-200px; left:0; width:100%; height:calc(100% + 200px); background-size:200px 200px; opacity:.7;
+  background-image:
+    radial-gradient(circle at 40px 20px,#fff 0 3px,transparent 4px),
+    radial-gradient(circle at 150px 90px,#fff 0 2.2px,transparent 3px),
+    radial-gradient(circle at 80px 170px,#fff 0 2.6px,transparent 3.4px),
+    radial-gradient(circle at 180px 190px,#fff 0 1.8px,transparent 2.6px);
+  animation:noelSnowB 10s linear infinite; }
+@keyframes noelSnowA { to { transform:translate(300px,300px); } }
+@keyframes noelSnowB { to { transform:translateY(200px); } }
+@keyframes noelTwinkle { 0%,100% { opacity:.55; } 50% { opacity:1; } }
+@media (prefers-reduced-motion:reduce) { body::before, body::after { display:none; } }
 </style>
 </head>
 <body>
